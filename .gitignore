@@ -1,0 +1,5 @@
+venv/
+chest_xray/
+*.hdf5
+__pycache__/
+.ipynb_checkpoints/
